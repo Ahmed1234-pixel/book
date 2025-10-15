@@ -1,0 +1,54 @@
+.section1 {
+    background-color: #f7ecde;
+}
+
+::selection {
+    background-color: #fec260;
+    color: black;
+}
+
+.ww {
+    font-family: "Pacifico", cursive;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 50px;
+    line-height: 60px;
+    color: rgb(53, 46, 40);
+}
+
+.logo {
+    position: relative;
+    width: fit-content;
+}
+
+.layer {
+    position: absolute;
+    bottom: 10px;
+    right: 0;
+    left: 0;
+    height: 20px;
+    background-color: #fec260;
+    z-index: -1;
+}
+
+.line {
+    width: 100%;
+    border-bottom: 2px dotted black;
+}
+
+.bookmark h2{
+    font-family: "Righteous", sans-serif;
+    font-size: 25px;
+    background-image: linear-gradient(to right, #3fa55c, #b2ac4a);
+    -webkit-background-clip: text;    
+    -webkit-text-fill-color: transparent;
+    width: fit-content;
+}
+
+.eee {
+    background-color: #9eb23b;
+}
+
+.eee:hover {
+    background-color: #768720 !important;
+}
